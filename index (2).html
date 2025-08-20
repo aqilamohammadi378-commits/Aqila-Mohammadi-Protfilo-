@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Aqila Mohammadi - Portfolio</title>
+  <!-- Google Fonts: Poppins -->
+  <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css" />
+  <script src="https://cdn.jsdelivr.net/npm/typed.js@2.0.12"></script>
+</head>
+<body>
+  <!-- Hero Section -->
+  <section class="hero">
+    <div class="hero-content">
+      <h1>Hello, I'm <span class="name">Aqila Mohammadi</span></h1>
+      <h2><span id="typed"></span></h2>
+      <a href="assets/resume.pdf" class="btn" target="_blank">Download Resume</a>
+    </div>
+  </section>
+
+  <!-- About Section -->
+  <section class="about" id="about">
+    <h2>About Me</h2>
+    <p>
+      I am a passionate and detail-oriented web developer, English teacher, and aspiring doctor. 
+      My journey has been shaped by a love for learning, teaching, and creating. 
+      I specialize in building responsive, user-friendly websites and interactive applications that solve real problems.
+    </p>
+  </section>
+
+  <!-- Projects Section -->
+  <section class="projects" id="projects">
+    <h2>Projects</h2>
+    <div class="project">
+      <h3>Combat Racing Game</h3>
+      <p>A mobile game concept combining racing and combat mechanics with offline multiplayer features.</p>
+    </div>
+    <div class="project">
+      <h3>Civic Engagement Project</h3>
+      <p>A social media awareness project that highlighted responsible digital citizenship and received great feedback.</p>
+    </div>
+    <div class="project">
+      <h3>Teaching Girls in Villages</h3>
+      <p>Volunteer initiative where I taught English for free to girls who couldn’t access schools.</p>
+    </div>
+    <div class="project">
+      <h3>JavaScript Learning</h3>
+      <p>Projects and practice exercises showcasing my growth in variables, arrays, and web interactivity.</p>
+    </div>
+  </section>
+
+  <!-- Blog Section -->
+  <section class="blog" id="blog">
+    <h2>Articles</h2>
+    <div class="article">
+      <h3>How Technology Empowers Girls in Villages</h3>
+      <p>Exploring how digital tools open up opportunities for education and personal growth.</p>
+    </div>
+    <div class="article">
+      <h3>Why I Love Web Development</h3>
+      <p>Sharing my journey of discovering the creativity and logic behind coding.</p>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact" id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: <a href="mailto:aqilamohammadi561@gmail.com">aqilamohammadi561@gmail.com</a></p>
+    <p>LinkedIn: <a href="https://www.linkedin.com/in/mohammadi123" target="_blank">linkedin.com/in/mohammadi123</a></p>
+  </section>
+
+  <script>
+    var typed = new Typed('#typed', {
+      strings: [
+        "Web Developer",
+        "English Teacher",
+        "Aspiring Doctor",
+        "Lifelong Learner"
+      ],
+      typeSpeed: 70,
+      backSpeed: 50,
+      loop: true
+    });
+  </script>
+</body>
+</html>
